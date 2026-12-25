@@ -1,10 +1,15 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Abdullah Al Mamun: Power Sector and Industrial Electrical"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"/>
+    <img src="assets/banner.svg" width="100%" alt="Abdullah Al Mamun: Power Sector and Industrial Electrical"/>
+  </picture>
 </p>
 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_Live_Site-0B1F3A?style=for-the-badge)](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/)
+[![CV](https://img.shields.io/badge/CV-View-F5A623?style=for-the-badge)](CV.md)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-al-mamun-842561458)
 [![Email](https://img.shields.io/badge/Email-mamun01eee%40gmail.com-F5A623?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mamun01eee@gmail.com)
 ![Location](https://img.shields.io/badge/Meherpur-Bangladesh-1F6F5B?style=for-the-badge)
@@ -32,7 +37,7 @@ PLC, VFD, HMI and Arduino/ESP32 are supporting skills from my industrial automat
 
 ## Supporting Skills
 
-- Industrial automation training at BM Engineering: PLC, VFD and HMI fundamentals
+- Industrial automation training at BM Engineering Firm, Rajshahi (3 months): PLC, VFD, MC and HMI fundamentals
 - Arduino and ESP32 based practical builds and electronics testing
 - Electrical diagram design and documentation, presented as interactive web diagrams
 - HTML, CSS and JavaScript, used to build and maintain my portfolio site
@@ -57,6 +62,25 @@ PLC, VFD, HMI and Arduino/ESP32 are supporting skills from my industrial automat
 | [Portfolio: 30 Interactive Electrical Diagrams](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/) | From Generation to Home, star-delta and DOL starters, substation and transformer protection, PFI, ATS, distribution and earthing, VFD motor control, IPS and solar, and more. Each diagram has a tap a block view, a step by step sequence and checks. |
 | [Electrical Projects](https://github.com/mamun01eee/electrical-projects) | Hands-on electrical project notes and diagrams: motor control and panel wiring, switchgear experiments, IPS and solar builds, and Arduino/ESP32 builds. |
 
+### Featured diagrams
+
+Click any diagram for the full project page: components and blocks, working sequence and safety checks.
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/mamun01eee/electrical-projects/blob/main/01-power-sector-and-distribution/fig-01-from-generation-to-home-bangladesh-power-system/README.md"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/01-power-sector-and-distribution/fig-01-from-generation-to-home-bangladesh-power-system/diagram.svg" width="100%" alt="FIG. 01: From Generation to Home: Bangladesh Power System"/></a><br/><b>FIG. 01: From Generation to Home: Bangladesh Power System</b></td>
+<td width="50%"><a href="https://github.com/mamun01eee/electrical-projects/blob/main/02-motor-control-switchgear-and-protection/fig-11-star-delta-starter/README.md"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/02-motor-control-switchgear-and-protection/fig-11-star-delta-starter/diagram.svg" width="100%" alt="FIG. 11: Star-Delta Starter"/></a><br/><b>FIG. 11: Star-Delta Starter</b></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/mamun01eee/electrical-projects/blob/main/03-ips-solar-backup-and-control/fig-17-ips-and-solar-power-systems/README.md"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/03-ips-solar-backup-and-control/fig-17-ips-and-solar-power-systems/diagram.svg" width="100%" alt="FIG. 17: IPS & Solar Power Systems"/></a><br/><b>FIG. 17: IPS & Solar Power Systems</b></td>
+<td width="50%"><a href="https://github.com/mamun01eee/electrical-projects/blob/main/01-power-sector-and-distribution/fig-03-transformer-protection-and-maintenance/README.md"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/01-power-sector-and-distribution/fig-03-transformer-protection-and-maintenance/diagram.svg" width="100%" alt="FIG. 03: Transformer Protection & Maintenance"/></a><br/><b>FIG. 03: Transformer Protection & Maintenance</b></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/mamun01eee/electrical-projects/blob/main/02-motor-control-switchgear-and-protection/fig-16-vfd-motor-speed-control/README.md"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/02-motor-control-switchgear-and-protection/fig-16-vfd-motor-speed-control/diagram.svg" width="100%" alt="FIG. 16: VFD Motor Speed Control"/></a><br/><b>FIG. 16: VFD Motor Speed Control</b></td>
+<td width="50%"><a href="https://github.com/mamun01eee/electrical-projects/blob/main/05-automation-and-builds/fig-30-plc-based-conveyor-control/README.md"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/05-automation-and-builds/fig-30-plc-based-conveyor-control/diagram.svg" width="100%" alt="FIG. 30: PLC-Based Conveyor Control"/></a><br/><b>FIG. 30: PLC-Based Conveyor Control</b></td>
+</tr>
+</table>
+
 Selected diagram topics from the portfolio:
 
 - From Generation to Home: the Bangladesh power system, generation to consumer
@@ -74,11 +98,11 @@ Practical electronics work, fault diagnosis and circuit testing.
 
 ## Education and Training
 
-- **Diploma in Electrical Technology**, Rajshahi Polytechnic Institute, 2023, CGPA 3.82
+- **Diploma in Electrical Technology**, Rajshahi Polytechnic Institute, Aug 2019 to Jul 2023, CGPA 3.82
 - **SSC Vocational (General Electrical Works)**, Technical School and College, Meherpur, 2019, GPA 5.00
-- **Industrial Automation** training, BM Engineering Firm, Rajshahi, 2023: PLC, VFD, MC and HMI
-- **Advanced Electrical and Electronics** training, SAE Job Care
-- **Computer Office Application** certificate, 2022
+- **Industrial Automation** training, BM Engineering Firm, Rajshahi, 3 months, certificate Oct 2023: PLC, VFD, MC and HMI
+- **Advanced Electrical and Electronics Knowledge and Complex Mathematical Problem-Solving**, SAE Job Care, 1 year
+- **Microsoft Office Application**, Digital Youth Development IT Network, 6 months, certificate Jun 2022
 
 ## Contact
 
