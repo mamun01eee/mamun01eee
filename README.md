@@ -1,26 +1,37 @@
 # Abdullah Al Mamun
 
-**Electrical Technician | PLC, VFD & HMI Automation | Arduino & ESP32 IoT | IPS & Solar Systems**
+**Electrical Technician | Power & Industrial Electrical Systems | Motor Control, Panels & Maintenance | Arduino & ESP32**
 
-## About
+Electrical technician based in Meherpur, Bangladesh, with a Diploma in Electrical Technology. My strongest interest is electrical work in the power sector and industry — keeping power systems, motors and control panels running safely and reliably.
 
-Electrical technician based in Meherpur, Bangladesh, with a Diploma in Electrical Technology from Rajshahi Polytechnic Institute (CGPA 3.82). Focused on industrial automation, motor control, embedded/IoT systems, and IPS and solar power systems.
+## Electrical & Power
 
-## Skills
+- Motor control circuits and starters
+- Control panel wiring and assembly
+- Switchgear, protection and distribution
+- Industrial wiring and installation
+- Preventive maintenance and fault troubleshooting
+- IPS (inverter) and solar power systems, battery and inverter setup
 
-- **Industrial Automation:** PLC programming, VFD configuration, HMI design, motor control and control-panel wiring
-- **Embedded & IoT:** Arduino, ESP32, sensors and IoT monitoring
-- **Power Systems:** IPS systems, solar systems, battery and inverter setup
-- **Design & Tools:** AutoCAD, electrical drawings and documentation
+## Automation & Electronics
+
+- Arduino and ESP32 control builds (Mr Arduino)
+- Sensors, measurement and small control projects
+- PLC, HMI and VFD training
+
+## Education
+
+- **Diploma in Electrical Technology** — Rajshahi Polytechnic Institute (CGPA 3.82)
+- **SSC (Vocational)** — GPA 5.00
 
 ## Projects
 
 - **Professional Portfolio:** https://mamun01eee.github.io/abdullah-al-mamun-portfolio/
-- Portfolio repository: https://github.com/mamun01eee/abdullah-al-mamun-portfolio
+- **Electrical Projects:** https://github.com/mamun01eee/electrical-projects — IPS and solar work, motor control and panel wiring, switchgear experiments, Arduino/ESP32 builds and a drone build
 
 ## Contact
 
-- Email: mamun01eee@gmail.com
-- LinkedIn: https://www.linkedin.com/in/abdullah-al-mamun-842561458/
-- Portfolio: https://mamun01eee.github.io/abdullah-al-mamun-portfolio/
-- Location: Meherpur, Bangladesh
+- **Location:** Meherpur, Bangladesh
+- **Email:** mamun01eee@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/abdullah-al-mamun-842561458/
+- **Portfolio:** https://mamun01eee.github.io/abdullah-al-mamun-portfolio/
