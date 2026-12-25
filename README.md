@@ -1,12 +1,12 @@
 # Abdullah Al Mamun
 
-**Electrical Technician | Power Sector & Industrial Electrical | Motor Control, Panel Wiring, Switchgear & Maintenance | IPS & Solar | PLC/VFD/HMI, Arduino/ESP32**
+**Electrical Technician | Power Sector & Industry (Electrical) | Motor Control, Panel Wiring, Switchgear & Maintenance | IPS & Solar | PLC/VFD/HMI, Arduino/ESP32, Flutter/Dart**
 
-Electrical Technician with a Diploma in Electrical Technology from Rajshahi Polytechnic Institute (2023, CGPA 3.82), based in Meherpur, Bangladesh. I focus on electrical work in the power sector and industry — motor control, panel wiring, switchgear and protection, electrical maintenance and troubleshooting, and IPS and solar backup systems. PLC, VFD, HMI and Arduino/ESP32 are supporting skills from my industrial automation training and hands-on builds.
+Electrical Technician with a Diploma in Electrical Technology from Rajshahi Polytechnic Institute (2023, CGPA 3.82), based in Meherpur, Bangladesh. I focus on electrical work in the power sector and industry — motor control, panel wiring, switchgear and protection, electrical maintenance and troubleshooting, and IPS and solar backup systems. PLC, VFD, HMI, Arduino/ESP32 and Flutter/Dart app development are supporting skills from my industrial automation training and hands-on builds.
 
 ## Skills
 
-### Power Sector & Industrial Electrical
+### Power Sector & Industry — Electrical
 
 - Motor control circuits and starters
 - Control panel wiring and assembly
@@ -15,7 +15,7 @@ Electrical Technician with a Diploma in Electrical Technology from Rajshahi Poly
 - Preventive maintenance and fault troubleshooting
 - IPS (inverter) and solar power systems, battery and inverter setup
 
-### Supporting Skills — Automation & Electronics
+### Supporting Skills — Automation, Electronics & App Development
 
 - PLC, VFD and HMI (industrial automation training)
 - Arduino and ESP32 control builds (Mr Arduino)
@@ -25,12 +25,12 @@ Electrical Technician with a Diploma in Electrical Technology from Rajshahi Poly
 ## Education
 
 - **Diploma in Electrical Technology** — Rajshahi Polytechnic Institute (2023, CGPA 3.82)
-- **SSC (Vocational)** — GPA 5.00
+- **SSC (Vocational)** — GPA 5.00 (2019)
 
 ## Projects
 
 - **Professional Portfolio:** https://mamun01eee.github.io/abdullah-al-mamun-portfolio/
-- **Electrical Projects:** https://github.com/mamun01eee/electrical-projects — IPS and solar work, motor control and panel wiring, switchgear experiments, Arduino/ESP32 builds and a drone build
+- **Electrical Projects:** https://github.com/mamun01eee/electrical-projects — IPS and solar work, motor control and panel wiring projects
 
 ## Contact
 
