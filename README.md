@@ -1,10 +1,12 @@
 # Abdullah Al Mamun
 
-**Electrical Technician | Power & Industrial Electrical Systems | Motor Control, Panels & Maintenance | Arduino & ESP32**
+**Electrical Technician | Power Sector & Industrial Electrical | Motor Control, Panel Wiring, Switchgear & Maintenance | IPS & Solar | PLC/VFD/HMI, Arduino/ESP32**
 
-Electrical technician based in Meherpur, Bangladesh, with a Diploma in Electrical Technology. My strongest interest is electrical work in the power sector and industry — keeping power systems, motors and control panels running safely and reliably.
+Electrical Technician with a Diploma in Electrical Technology from Rajshahi Polytechnic Institute (2023, CGPA 3.82), based in Meherpur, Bangladesh. I focus on electrical work in the power sector and industry — motor control, panel wiring, switchgear and protection, electrical maintenance and troubleshooting, and IPS and solar backup systems. PLC, VFD, HMI and Arduino/ESP32 are supporting skills from my industrial automation training and hands-on builds.
 
-## Electrical & Power
+## Skills
+
+### Power Sector & Industrial Electrical
 
 - Motor control circuits and starters
 - Control panel wiring and assembly
@@ -13,15 +15,16 @@ Electrical technician based in Meherpur, Bangladesh, with a Diploma in Electrica
 - Preventive maintenance and fault troubleshooting
 - IPS (inverter) and solar power systems, battery and inverter setup
 
-## Automation & Electronics
+### Supporting Skills — Automation & Electronics
 
+- PLC, VFD and HMI (industrial automation training)
 - Arduino and ESP32 control builds (Mr Arduino)
 - Sensors, measurement and small control projects
-- PLC, HMI and VFD training
+- App development with Flutter and Dart (additional skill)
 
 ## Education
 
-- **Diploma in Electrical Technology** — Rajshahi Polytechnic Institute (CGPA 3.82)
+- **Diploma in Electrical Technology** — Rajshahi Polytechnic Institute (2023, CGPA 3.82)
 - **SSC (Vocational)** — GPA 5.00
 
 ## Projects
