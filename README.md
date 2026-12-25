@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Abdullah Al Mamun: Electrical Technician, Power Sector and Industrial Electrical"/>
+  <img src="assets/banner.svg" width="100%" alt="Abdullah Al Mamun: Power Sector and Industrial Electrical"/>
 </p>
 
 <div align="center">
@@ -15,7 +15,7 @@
 
 ## About
 
-Electrical Technician with a Diploma in Electrical Technology from Rajshahi Polytechnic Institute (2023, CGPA 3.82), based in Meherpur, Bangladesh. My main focus is electrical work in the power sector and industry: motor control, panel wiring, switchgear and protection, electrical installation, maintenance and troubleshooting, and IPS and solar backup systems.
+Diploma in Electrical Technology graduate of Rajshahi Polytechnic Institute (2023, CGPA 3.82), based in Meherpur, Bangladesh. My main focus is electrical work in the power sector and industry: motor control, panel wiring, switchgear and protection, electrical installation, maintenance and troubleshooting, and IPS and solar backup systems.
 
 PLC, VFD, HMI and Arduino/ESP32 are supporting skills from my industrial automation training and hands-on builds. I document my work with clear diagrams, step by step sequences and safety checks, so every circuit can be understood, tested and maintained.
 
