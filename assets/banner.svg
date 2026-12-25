@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Abdullah Al Mamun, Electrical Technician, Power Sector and Industrial Electrical">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07182E"/>
+      <stop offset="0.55" stop-color="#0C2748"/>
+      <stop offset="1" stop-color="#12406E"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC94D"/>
+      <stop offset="1" stop-color="#F08C00"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.55">
+      <stop offset="0" stop-color="#F5A623" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#F5A623" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#glow)"/>
+
+  <!-- circuit traces -->
+  <g fill="none" stroke="#F5A623" stroke-width="2" opacity="0.45">
+    <polyline points="0,292 180,292 230,242 420,242"/>
+    <polyline points="0,52 140,52 190,102 330,102"/>
+    <polyline points="1200,300 1030,300 980,250 860,250"/>
+    <polyline points="1200,44 1080,44 1030,94 920,94"/>
+    <polyline points="620,340 620,300 680,300"/>
+  </g>
+  <g fill="#FFC94D" opacity="0.9">
+    <circle cx="420" cy="242" r="5"/>
+    <circle cx="330" cy="102" r="5"/>
+    <circle cx="860" cy="250" r="5"/>
+    <circle cx="920" cy="94" r="5"/>
+    <circle cx="680" cy="300" r="5"/>
+    <circle cx="180" cy="292" r="4"/>
+    <circle cx="140" cy="52" r="4"/>
+  </g>
+
+  <!-- left accent bar -->
+  <rect x="56" y="62" width="6" height="216" rx="3" fill="url(#amber)"/>
+
+  <!-- text block -->
+  <text x="88" y="92" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="5" fill="#FFC94D">ELECTRICAL TECHNICIAN</text>
+  <text x="86" y="156" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="63" font-weight="800" fill="#FFFFFF">Abdullah Al Mamun</text>
+  <text x="88" y="202" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#FFC94D">Power Sector and Industrial Electrical</text>
+  <text x="88" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#C9D9EC">Motor Control &#8226; Panel Wiring &#8226; Switchgear and Protection</text>
+  <text x="88" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#C9D9EC">Maintenance and Troubleshooting &#8226; IPS and Solar Systems</text>
+
+  <!-- bolt emblem -->
+  <g>
+    <circle cx="1024" cy="170" r="104" fill="none" stroke="#F5A623" stroke-width="2" opacity="0.55"/>
+    <circle cx="1024" cy="170" r="88" fill="#0A213F" stroke="#2A5A8C" stroke-width="1.5"/>
+    <polygon points="1052,84 972,196 1016,196 994,256 1078,140 1030,140" fill="url(#amber)"/>
+  </g>
+
+  <text x="1144" y="318" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#8FB0D1">Meherpur, Bangladesh</text>
+</svg>
