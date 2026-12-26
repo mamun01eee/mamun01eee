@@ -10,7 +10,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_Live_Site-0B1F3A?style=for-the-badge)](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/)
 [![Download CV](https://img.shields.io/badge/CV-Download_PDF-F5A623?style=for-the-badge)](https://github.com/mamun01eee/mamun01eee/raw/main/Abdullah-Al-Mamun-CV.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-al-mamun-842561458)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mamun01eee/)
 [![Email](https://img.shields.io/badge/Email-mamun01eee%40gmail.com-F5A623?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mamun01eee@gmail.com)
 ![Location](https://img.shields.io/badge/Meherpur-Bangladesh-1F6F5B?style=for-the-badge)
 
@@ -111,7 +111,7 @@ Practical electronics work, fault diagnosis and circuit testing.
 ## Contact
 
 - Portfolio: https://mamun01eee.github.io/abdullah-al-mamun-portfolio/
-- LinkedIn: https://www.linkedin.com/in/abdullah-al-mamun-842561458
+- LinkedIn: https://www.linkedin.com/in/mamun01eee/
 - Email: mamun01eee@gmail.com
 - Location: Meherpur, Bangladesh
 
