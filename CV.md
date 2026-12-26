@@ -6,7 +6,7 @@ Meherpur, Bangladesh | [mamun01eee@gmail.com](mailto:mamun01eee@gmail.com)
 
 Portfolio: [mamun01eee.github.io/abdullah-al-mamun-portfolio](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/) | GitHub: [github.com/mamun01eee](https://github.com/mamun01eee) | LinkedIn: [linkedin.com/in/abdullah-al-mamun-842561458](https://www.linkedin.com/in/abdullah-al-mamun-842561458)
 
-Diploma in Electrical Technology graduate focused on the power sector and industrial electrical work: motor control, panel wiring, switchgear and protection, distribution, earthing, IPS and solar systems, and maintenance and troubleshooting. Portfolio presents 30 interactive electrical diagrams.
+Diploma in Electrical Technology graduate focused on the power sector and industrial electrical work: motor control, panel wiring, switchgear and protection, distribution, earthing, IPS and solar systems, and maintenance and troubleshooting. Portfolio presents interactive electrical diagrams.
 
 ## Core Skills
 
@@ -63,4 +63,4 @@ GPA 5.00
 
 ## Featured Work
 
-30 interactive diagrams covering generation to home, substation and transformer protection, motor control, distribution, IPS and solar, electronics and automation: [mamun01eee.github.io/abdullah-al-mamun-portfolio](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/)
+Interactive diagrams covering generation to home, substation and transformer protection, motor control, distribution, IPS and solar, electronics and automation: [mamun01eee.github.io/abdullah-al-mamun-portfolio](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/)

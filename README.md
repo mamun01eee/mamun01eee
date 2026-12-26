@@ -59,7 +59,7 @@ PLC, VFD, HMI and Arduino/ESP32 are supporting skills from my industrial automat
 
 | Project | What it shows |
 | --- | --- |
-| [Portfolio: 30 Interactive Electrical Diagrams](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/) | From Generation to Home, star-delta and DOL starters, substation and transformer protection, PFI, ATS, distribution and earthing, VFD motor control, IPS and solar, and more. Each diagram has a tap a block view, a step by step sequence and checks. |
+| [Portfolio: Interactive Electrical Diagrams](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/) | From Generation to Home, star-delta and DOL starters, substation and transformer protection, PFI, ATS, distribution and earthing, VFD motor control, IPS and solar, and more. Each diagram has a tap a block view, a step by step sequence and checks. |
 | [Electrical Projects](https://github.com/mamun01eee/electrical-projects) | Hands-on electrical project notes and diagrams: motor control and panel wiring, switchgear experiments, IPS and solar builds, and Arduino/ESP32 builds. |
 | [Generation to Home](https://github.com/mamun01eee/generation-to-home) | The Bangladesh power system in one diagram: generation, transmission, substations, distribution and 230 V home supply. |
 | [Star-Delta Starter](https://github.com/mamun01eee/star-delta-starter) | Power and control circuits, timer changeover, interlocking and overload protection, with DOL starter reference. |
