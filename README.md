@@ -72,16 +72,16 @@ Click any diagram for the full project page: components and blocks, working sequ
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/mamun01eee/generation-to-home"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/01-power-sector-and-distribution/fig-01-from-generation-to-home-bangladesh-power-system/diagram.svg" width="100%" alt="FIG. 01: From Generation to Home: Bangladesh Power System"/></a><br/><b>FIG. 01: From Generation to Home: Bangladesh Power System</b></td>
-<td width="50%"><a href="https://github.com/mamun01eee/star-delta-starter"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/02-motor-control-switchgear-and-protection/fig-11-star-delta-starter/diagram.svg" width="100%" alt="FIG. 11: Star-Delta Starter"/></a><br/><b>FIG. 11: Star-Delta Starter</b></td>
+<td width="50%"><a href="https://github.com/mamun01eee/generation-to-home"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/01-power-sector-and-distribution/fig-01-from-generation-to-home-bangladesh-power-system/diagram.svg" width="100%" alt="From Generation to Home: Bangladesh Power System"/></a><br/><b>From Generation to Home: Bangladesh Power System</b></td>
+<td width="50%"><a href="https://github.com/mamun01eee/star-delta-starter"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/02-motor-control-switchgear-and-protection/fig-11-star-delta-starter/diagram.svg" width="100%" alt="Star-Delta Starter"/></a><br/><b>Star-Delta Starter</b></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/mamun01eee/ips-and-solar-systems"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/03-ips-solar-backup-and-control/fig-17-ips-and-solar-power-systems/diagram.svg" width="100%" alt="FIG. 17: IPS & Solar Power Systems"/></a><br/><b>FIG. 17: IPS & Solar Power Systems</b></td>
-<td width="50%"><a href="https://github.com/mamun01eee/electrical-projects/blob/main/01-power-sector-and-distribution/fig-03-transformer-protection-and-maintenance/README.md"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/01-power-sector-and-distribution/fig-03-transformer-protection-and-maintenance/diagram.svg" width="100%" alt="FIG. 03: Transformer Protection & Maintenance"/></a><br/><b>FIG. 03: Transformer Protection & Maintenance</b></td>
+<td width="50%"><a href="https://github.com/mamun01eee/ips-and-solar-systems"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/03-ips-solar-backup-and-control/fig-17-ips-and-solar-power-systems/diagram.svg" width="100%" alt="IPS & Solar Power Systems"/></a><br/><b>IPS & Solar Power Systems</b></td>
+<td width="50%"><a href="https://github.com/mamun01eee/electrical-projects/blob/main/01-power-sector-and-distribution/fig-03-transformer-protection-and-maintenance/README.md"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/01-power-sector-and-distribution/fig-03-transformer-protection-and-maintenance/diagram.svg" width="100%" alt="Transformer Protection & Maintenance"/></a><br/><b>Transformer Protection & Maintenance</b></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/mamun01eee/plc-vfd-automation"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/02-motor-control-switchgear-and-protection/fig-16-vfd-motor-speed-control/diagram.svg" width="100%" alt="FIG. 16: VFD Motor Speed Control"/></a><br/><b>FIG. 16: VFD Motor Speed Control</b></td>
-<td width="50%"><a href="https://github.com/mamun01eee/plc-vfd-automation"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/05-automation-and-builds/fig-30-plc-based-conveyor-control/diagram.svg" width="100%" alt="FIG. 30: PLC-Based Conveyor Control"/></a><br/><b>FIG. 30: PLC-Based Conveyor Control</b></td>
+<td width="50%"><a href="https://github.com/mamun01eee/plc-vfd-automation"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/02-motor-control-switchgear-and-protection/fig-16-vfd-motor-speed-control/diagram.svg" width="100%" alt="VFD Motor Speed Control"/></a><br/><b>VFD Motor Speed Control</b></td>
+<td width="50%"><a href="https://github.com/mamun01eee/plc-vfd-automation"><img src="https://raw.githubusercontent.com/mamun01eee/electrical-projects/main/05-automation-and-builds/fig-30-plc-based-conveyor-control/diagram.svg" width="100%" alt="PLC-Based Conveyor Control"/></a><br/><b>PLC-Based Conveyor Control</b></td>
 </tr>
 </table>
 
