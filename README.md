@@ -9,7 +9,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_Live_Site-0B1F3A?style=for-the-badge)](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/)
-[![Download CV](https://img.shields.io/badge/CV-Download_PDF-F5A623?style=for-the-badge)](https://github.com/mamun01eee/mamun01eee/raw/main/Abdullah-Al-Mamun-CV.pdf)
+[![Download Resume](https://img.shields.io/badge/Resume-Download_PDF-F5A623?style=for-the-badge)](https://github.com/mamun01eee/mamun01eee/raw/main/Abdullah-Al-Mamun-CV.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mamun01eee/)
 [![Email](https://img.shields.io/badge/Email-mamun01eee%40gmail.com-F5A623?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mamun01eee@gmail.com)
 ![Location](https://img.shields.io/badge/Meherpur-Bangladesh-1F6F5B?style=for-the-badge)
@@ -69,6 +69,12 @@ PLC, VFD, HMI and Arduino/ESP32 are supporting skills from my industrial automat
 ### Featured diagrams
 
 Click any diagram for the full project page: components and blocks, working sequence and safety checks.
+
+<div align="center">
+
+[![Open Live Interactive Diagrams](https://img.shields.io/badge/Open_Live_Interactive_Diagrams-TAP_A_BLOCK-0B1F3A?style=for-the-badge)](https://mamun01eee.github.io/abdullah-al-mamun-portfolio/)
+
+</div>
 
 <table>
 <tr>
